@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seriden Dizilere · Nahit Boran</title>
+  <meta name="claude:search" content="Seriden Dizilere, Nahit Boran'ın kişisel portföy ve tanıtım sitesi. Ziyaretçi hizmetleri, PitchLab vaka çalışmasını, projeleri, yetkinlikleri ve çalışma sürecini inceler, iletişim formuyla e-posta taslağı hazırlar. Beyaz zemin üzerinde kobalt mavisi alanlar ve sarı vurgular, matematiksel seri animasyonu içeren modern bir tek sayfa web sitesi.">
+  <meta name="description" content="Nahit Boran · Matematik altyapılı yazılım geliştirici. Web siteleri, veri odaklı uygulamalar ve algoritmik çözümler.">
+  <meta property="og:title" content="Seriden Dizilere · Nahit Boran">
+  <meta property="og:description" content="Matematiğin serilerinden kodun dizilerine: web, veri ve algoritma odaklı yazılım.">
+  <meta property="og:image" content="assets/park.jpg">
+  <meta name="theme-color" content="#1f3cff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3cff'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23ffd23f'%3E%CE%A3%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#hakkimda">İçeriğe geç</a>
+
+  <!-- ============ ÜST MENÜ ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#top" aria-label="Seriden Dizilere, başa dön">
+        <span class="logo-mark" aria-hidden="true">Σ</span>
+        <span class="logo-text">Seriden Dizilere</span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Ana menü">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#pitchlab">Vaka çalışması</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#yetkinlikler">Yetkinlikler</a>
+        <a class="btn small" href="#iletisim">İletişime geç</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ GİRİŞ (HERO) ============ -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot"></span> Yeni projelere açığım</p>
+          <h1>Seriden<br>Dizilere.</h1>
+          <p class="lead">Ben Nahit Boran. Matematiğin disipliniyle web siteleri, veri odaklı uygulamalar ve algoritmik çözümler geliştiriyorum. Fikrinizi sade, hızlı ve işe yarayan bir ürüne dönüştürelim.</p>
+          <div class="cta-row">
+            <a class="btn" href="#iletisim">Proje teklifi al</a>
+            <a class="btn ghost" href="#pitchlab">Örnek çalışmayı gör</a>
+          </div>
+          <ul class="hero-meta">
+            <li><strong>Matematik</strong> TED Üniversitesi</li>
+            <li><strong>Programcılık</strong> Ostim Teknik Üniversitesi</li>
+          </ul>
+        </div>
+
+        <figure class="hero-art">
+          <img src="assets/park.jpg" alt="Nahit Boran, parkta" width="1000" height="1333">
+          <div class="series-card" aria-label="Σ 1/2ⁿ serisinin kısmi toplamları, bir diziye dönüşüyor">
+            <div class="sc-head">
+              <span class="sc-formula">Σ <sup>1</sup>⁄<sub>2ⁿ</sub></span>
+              <span class="sc-sum">S = <b id="sc-sum">0.000</b></span>
+            </div>
+            <div class="sc-bars" id="sc-bars"></div>
+            <code class="sc-array" id="sc-array">[ ]</code>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ GÖSTERGELER ============ -->
+    <section class="facts" aria-label="Öne çıkan rakamlar">
+      <div class="wrap facts-in" id="facts"></div>
+    </section>
+
+    <!-- ============ HAKKIMDA ============ -->
+    <section class="section" id="hakkimda">
+      <div class="wrap about">
+        <figure class="about-photo reveal">
+          <img src="assets/deniz.jpg" alt="Nahit Boran, İstanbul Boğazı kıyısında" loading="lazy" width="800" height="1234">
+          <figcaption>Problemi parçalara ayır, sabırla çöz, sade bir ürüne dönüştür.</figcaption>
+        </figure>
+        <div class="about-text">
+          <h2 class="reveal">Matematikten koda uzanan bir yol</h2>
+          <p class="big reveal" id="about-intro"></p>
+          <div id="about-paras" class="reveal"></div>
+          <ol class="timeline" id="timeline"></ol>
+          <div class="chips reveal" id="interests" aria-label="İlgi alanları"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HİZMETLER ============ -->
+    <section class="section tint" id="hizmetler">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2>Sizin için neler yapabilirim</h2>
+          <p>Küçük bir tanıtım sitesinden veriye dayalı bir platforma kadar, fikirden yayına her adımda.</p>
+        </div>
+        <div class="services" id="services"></div>
+      </div>
+    </section>
+
+    <!-- ============ VAKA ÇALIŞMASI ============ -->
+    <section class="section case" id="pitchlab">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2>PitchLab: 32 bin oyuncuyu oynanabilir hale getirmek</h2>
+          <p>Vaka çalışması · Küresel futbol oyunları ve ansiklopedisi</p>
+        </div>
+        <div class="case-grid">
+          <figure class="case-shot reveal">
+            <div class="browser"><i></i><i></i><i></i><span>pitchlab</span></div>
+            <img src="assets/pitchlab.jpg" alt="PitchLab ana sayfa ekran görüntüsü" loading="lazy" width="1024" height="825">
+          </figure>
+          <div class="case-body">
+            <div class="case-block reveal">
+              <h3>Problem</h3>
+              <p id="case-problem"></p>
+            </div>
+            <div class="case-block reveal">
+              <h3>Çözüm</h3>
+              <p id="case-solution"></p>
+            </div>
+            <div class="case-stats reveal" id="case-stats"></div>
+            <div class="chips reveal" id="case-stack"></div>
+          </div>
+        </div>
+        <div class="modes" id="modes"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJELER ============ -->
+    <section class="section tint" id="projeler">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2>Üzerinde çalıştığım projeler</h2>
+          <p>Geliştirme, araştırma ve tasarım aşamasındaki işler.</p>
+        </div>
+        <div class="projects" id="projects"></div>
+      </div>
+    </section>
+
+    <!-- ============ YETKİNLİKLER + SÜREÇ ============ -->
+    <section class="section" id="yetkinlikler">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2>Yetkinlikler</h2>
+          <p>Matematik altyapısı üzerine kurulu, web ve veri odaklı bir araç seti.</p>
+        </div>
+        <div class="skills" id="skills"></div>
+        <p class="highlight reveal">Python kütüphaneleriyle geliştirdiğim web sitesine veri aktarımını uçtan uca kurdum.</p>
+
+        <h3 class="sub reveal" id="surec">Nasıl çalışıyorum</h3>
+        <ol class="process" id="process"></ol>
+      </div>
+    </section>
+
+    <!-- ============ İLETİŞİM ============ -->
+    <section class="contact" id="iletisim">
+      <div class="wrap contact-in">
+        <div class="contact-copy reveal">
+          <h2>Bir sonraki diziyi birlikte yazalım.</h2>
+          <p>Bir web siteniz, veri projeniz ya da aklınızda bir fikir mi var? Kısaca anlatın, en kısa sürede dönüş yapayım.</p>
+          <ul class="contact-list">
+            <li>
+              <span>E-posta</span>
+              <a id="c-mail" href="#"></a>
+              <button class="copy" id="copy-mail" type="button">Kopyala</button>
+            </li>
+            <li>
+              <span>GitHub</span>
+              <a id="c-gh" href="#" target="_blank" rel="noopener"></a>
+            </li>
+            <li>
+              <span>Konum</span>
+              <b id="c-loc"></b>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="row2">
+            <label>Adınız<input id="f-name" name="name" type="text" maxlength="60" autocomplete="name" required></label>
+            <label>E-posta adresiniz<input id="f-mail" name="email" type="email" maxlength="80" autocomplete="email" required></label>
+          </div>
+          <label>Konu
+            <select id="f-topic" name="topic">
+              <option>Web sitesi</option>
+              <option>Veri / Python uygulaması</option>
+              <option>Algoritma / hesaplama</option>
+              <option>Oyun / hikâye</option>
+              <option>Staj / iş teklifi</option>
+              <option>Diğer</option>
+            </select>
+          </label>
+          <label>Mesajınız<textarea id="f-msg" name="message" rows="5" maxlength="1500" required></textarea></label>
+          <p class="form-msg" id="form-msg" role="status"></p>
+          <button class="btn yellow block" type="submit" id="f-send">Mesajı gönder</button>
+          <p class="fine">Mesajınız doğrudan bana iletilir; e-posta adresiniz yalnızca size dönüş yapmak için kullanılır.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">Σ</span><span class="logo-text">Seriden Dizilere</span></a>
+      <p>© <span id="year"></span> Nahit Boran · Matematiğin serilerinden kodun dizilerine.</p>
+      <a href="#top" class="totop">Başa dön ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
